@@ -19,7 +19,7 @@ const socialLinks = {
   },
   x: {
     title: "X (Twitter)",
-    description: "@syzen_zen",
+    description: "@sichengch",
   },
   linkedin: {
     title: "LinkedIn",
@@ -106,7 +106,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -160,7 +160,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -214,7 +214,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -268,7 +268,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -322,7 +322,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -376,7 +376,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -430,7 +430,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -484,7 +484,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -538,7 +538,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -1026,7 +1026,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -1080,7 +1080,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -1134,7 +1134,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -1188,7 +1188,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -1242,7 +1242,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
@@ -1296,7 +1296,7 @@ export const copy = {
       },
       x: {
         title: "X (Twitter)",
-        description: "@syzen_zen",
+        description: "@sichengch",
       },
       linkedin: {
         title: "LinkedIn",
